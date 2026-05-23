@@ -1,4 +1,4 @@
-import { render, type CollectionEntry, getCollection } from "astro:content";
+import { type CollectionEntry, getCollection, render } from "astro:content";
 import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import { getCategoryUrl } from "@utils/url-utils.ts";
@@ -60,10 +60,13 @@ export async function getTotalWords(): Promise<number> {
 
 	const posts = await getRawSortedPosts();
 	const renderedPosts = await Promise.all(posts.map((post) => render(post)));
-	const totalWords = renderedPosts.reduce((sum, { remarkPluginFrontmatter }) => {
-		const words = Number(remarkPluginFrontmatter?.words ?? 0);
-		return sum + (Number.isFinite(words) ? words : 0);
-	}, 0);
+	const totalWords = renderedPosts.reduce(
+		(sum, { remarkPluginFrontmatter }) => {
+			const words = Number(remarkPluginFrontmatter?.words ?? 0);
+			return sum + (Number.isFinite(words) ? words : 0);
+		},
+		0,
+	);
 
 	totalWordsCache = totalWords;
 	return totalWords;

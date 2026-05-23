@@ -21,7 +21,7 @@ export type SiteConfig = {
 		hue: number;
 		fixed: boolean;
 	};
-	
+
 	background: {
 		enable: boolean;
 		src: string;
@@ -31,7 +31,7 @@ export type SiteConfig = {
 		attachment?: "fixed" | "scroll" | "local";
 		opacity?: number;
 	};
-	
+
 	banner: {
 		enable: boolean;
 		src: string;
@@ -89,9 +89,7 @@ export type LicenseConfig = {
 	url: string;
 };
 
-export type LIGHT_DARK_MODE =
-	| typeof LIGHT_MODE
-	| typeof DARK_MODE
+export type LIGHT_DARK_MODE = typeof LIGHT_MODE | typeof DARK_MODE;
 
 export type BlogPostData = {
 	body: string;
@@ -124,4 +122,10 @@ export type UmamiConfig = {
 	baseUrl: string;
 	shareId: string;
 	timezone: string;
+};
+
+export type FeedbackConfig = {
+	enable: boolean;
+	apiEndpoint: string;
+	debug?: boolean;
 };

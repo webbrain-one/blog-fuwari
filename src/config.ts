@@ -1,5 +1,6 @@
 import type {
 	ExpressiveCodeConfig,
+	FeedbackConfig,
 	LicenseConfig,
 	NavBarConfig,
 	ProfileConfig,
@@ -43,8 +44,8 @@ export const siteConfig: SiteConfig = {
 	},
 	favicon: [
 		{
-			src: '/assets/avatar.jpg',
-		}
+			src: "/assets/avatar.jpg",
+		},
 		// Leave this array empty to use the default favicon
 		// {
 		//   src: '/favicon/icon.png',    // Path of the favicon, relative to the /public directory
@@ -124,6 +125,12 @@ export const expressiveCodeConfig: ExpressiveCodeConfig = {
 	// Note: Some styles (such as background color) are being overridden, see the astro.config.mjs file.
 	// Please select a dark theme, as this blog theme currently only supports dark background color
 	theme: "github-dark",
+};
+
+export const feedbackConfig: FeedbackConfig = {
+	enable: true,
+	apiEndpoint: "https://blog-feedback.adclosenn.top",
+	debug: false,
 };
 
 export const umamiConfig: UmamiConfig = {

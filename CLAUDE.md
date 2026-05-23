@@ -99,3 +99,4 @@ src/
 - Biome 不处理 CSS 文件（在 `biome.json` 中排除）
 - Svelte 组件使用 Svelte 5 语法
 - 主题色基于 CSS 变量 `--hue` 动态计算
+- 不要执行构建，除非特别要求
