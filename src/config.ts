@@ -129,7 +129,7 @@ export const expressiveCodeConfig: ExpressiveCodeConfig = {
 
 export const feedbackConfig: FeedbackConfig = {
 	enable: true,
-	apiEndpoint: "https://blog-feedback.adclosenn.top",
+	apiEndpoint: "https://blog-feedback.adclosenn.top/api/feedback",
 	debug: false,
 };
 
