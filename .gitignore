@@ -37,3 +37,9 @@ yarn.lock
 
 build.log
 .traces
+
+# 2026/5/23 Feedback module api backend
+feedback-api/*
+!feedback-api/database.py
+!feedback-api/main.py
+!feedback-api/requirements.txt
